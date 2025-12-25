@@ -1,0 +1,128 @@
+.home-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.link-shrinker-box {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 30px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.link-shrinker-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: #333;
+}
+
+.link-shrinker-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-weight: 500;
+  color: #555;
+  font-size: 14px;
+}
+
+.input-field {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.1);
+}
+
+.output-field {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+.shorten-button {
+  padding: 12px 24px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  align-self: flex-start;
+}
+
+.shorten-button:hover {
+  background-color: #0056b3;
+}
+
+.shorten-button:active {
+  background-color: #004085;
+}
+
+.short-url-container {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.short-url-container .input-field {
+  flex: 1;
+}
+
+.test-link-button,
+.copy-button {
+  padding: 10px 16px;
+  border: 1px solid #007bff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.test-link-button {
+  background-color: #28a745;
+  color: white;
+  border-color: #28a745;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.test-link-button:hover {
+  background-color: #218838;
+  border-color: #1e7e34;
+}
+
+.copy-button {
+  background-color: #fff;
+  color: #007bff;
+}
+
+.copy-button:hover {
+  background-color: #007bff;
+  color: white;
+}
+
